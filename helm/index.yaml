@@ -2,6 +2,54 @@ apiVersion: v1
 entries:
   lifeboat:
   - apiVersion: v2
+    appVersion: 2.2.74
+    created: "2026-12-17T06:36:12.216086+05:30"
+    description: 'Lifeboat — high-performance LLM inference server: control plane,
+      management UI and inference engine in a single GPU-enabled container, by iterate.ai. '
+    digest: 6d340b1b562fcb44ab421edc1af6a9575dd2fcffc5b53a39388a02f9456ae741
+    home: https://iterate.ai/lifeboat
+    icon: https://cdn.prod.website-files.com/66faf094459c16fad4ecb09a/6a750aa136518d956718d7d5_Lifboat-Logo-Black.png
+    keywords:
+    - llm
+    - inference
+    - agentic
+    - gpu
+    - nvidia
+    maintainers:
+    - email: arul@iterate.ai
+      name: iterate.ai
+    name: lifeboat
+    sources:
+    - https://iterate.ai/lifeboat
+    type: application
+    urls:
+    - https://raw.githubusercontent.com/IterateAI/lifeboat-releases/main/helm/lifeboat-2.2.74.tgz
+    version: 2.2.74
+  - apiVersion: v2
+    appVersion: 2.2.74
+    created: "2026-12-17T06:36:12.216086+05:30"
+    description: 'Lifeboat — high-performance LLM inference server: control plane,
+      management UI and inference engine in a single GPU-enabled container, by iterate.ai. '
+    digest: 6d340b1b562fcb44ab421edc1af6a9575dd2fcffc5b53a39388a02f9456ae741
+    home: https://iterate.ai/lifeboat
+    icon: https://cdn.prod.website-files.com/66faf094459c16fad4ecb09a/6a750aa136518d956718d7d5_Lifboat-Logo-Black.png
+    keywords:
+    - llm
+    - inference
+    - agentic
+    - gpu
+    - nvidia
+    maintainers:
+    - email: arul@iterate.ai
+      name: iterate.ai
+    name: lifeboat
+    sources:
+    - https://iterate.ai/lifeboat
+    type: application
+    urls:
+    - https://raw.githubusercontent.com/IterateAI/lifeboat-releases/main/helm/lifeboat-latest.tgz
+    version: 2.2.74
+  - apiVersion: v2
     appVersion: 2.2.53
     created: "2026-09-23T21:54:43.465278+05:30"
     description: 'Lifeboat — high-performance LLM inference server: control plane,
@@ -24,30 +72,6 @@ entries:
     type: application
     urls:
     - https://raw.githubusercontent.com/IterateAI/lifeboat-releases/main/helm/lifeboat-2.2.53.tgz
-    version: 2.2.53
-  - apiVersion: v2
-    appVersion: 2.2.53
-    created: "2026-09-23T21:54:43.466031+05:30"
-    description: 'Lifeboat — high-performance LLM inference server: control plane,
-      management UI and inference engine in a single GPU-enabled container, by iterate.ai. '
-    digest: d93232896190bb33f77cdf81c5cb5269f10c57fb3e9e463ffe3afb9d174017f0
-    home: https://iterate.ai/lifeboat
-    icon: https://cdn.prod.website-files.com/66faf094459c16fad4ecb09a/6a750aa136518d956718d7d5_Lifboat-Logo-Black.png
-    keywords:
-    - llm
-    - inference
-    - agentic
-    - gpu
-    - nvidia
-    maintainers:
-    - email: arul@iterate.ai
-      name: iterate.ai
-    name: lifeboat
-    sources:
-    - https://iterate.ai/lifeboat
-    type: application
-    urls:
-    - https://raw.githubusercontent.com/IterateAI/lifeboat-releases/main/helm/lifeboat-latest.tgz
     version: 2.2.53
   - apiVersion: v2
     appVersion: 2.2.49
